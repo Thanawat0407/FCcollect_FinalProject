@@ -1,0 +1,382 @@
+[
+  {
+    "team": {
+      "id": 42,
+      "name": "Arsenal",
+      "code": "ARS",
+      "country": "England",
+      "founded": 1886,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/42.png"
+    },
+    "venue": {
+      "name": "Emirates Stadium",
+      "city": "London",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Premier League",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 40,
+      "name": "Liverpool",
+      "code": "LIV",
+      "country": "England",
+      "founded": 1892,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/40.png"
+    },
+    "venue": {
+      "name": "Anfield",
+      "city": "Liverpool",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Premier League",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 50,
+      "name": "Manchester City",
+      "code": "MAN",
+      "country": "England",
+      "founded": 1880,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/50.png"
+    },
+    "venue": {
+      "name": "Etihad Stadium",
+      "city": "Manchester",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Premier League",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 33,
+      "name": "Manchester United",
+      "code": "MAN",
+      "country": "England",
+      "founded": 1878,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/33.png"
+    },
+    "venue": {
+      "name": "Old Trafford",
+      "city": "Manchester",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Premier League",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 49,
+      "name": "Chelsea",
+      "code": "CHE",
+      "country": "England",
+      "founded": 1905,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/49.png"
+    },
+    "venue": {
+      "name": "Stamford Bridge",
+      "city": "London",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Premier League",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 47,
+      "name": "Tottenham Hotspur",
+      "code": "TOT",
+      "country": "England",
+      "founded": 1882,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/47.png"
+    },
+    "venue": {
+      "name": "Tottenham Hotspur Stadium",
+      "city": "London",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Premier League",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 66,
+      "name": "Aston Villa",
+      "code": "AST",
+      "country": "England",
+      "founded": 1874,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/66.png"
+    },
+    "venue": {
+      "name": "Villa Park",
+      "city": "Birmingham",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Premier League",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 34,
+      "name": "Newcastle United",
+      "code": "NEW",
+      "country": "England",
+      "founded": 1892,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/34.png"
+    },
+    "venue": {
+      "name": "St James' Park",
+      "city": "Newcastle",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Premier League",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 541,
+      "name": "Real Madrid",
+      "code": "REA",
+      "country": "Spain",
+      "founded": 1902,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/541.png"
+    },
+    "venue": {
+      "name": "Santiago Bernabéu",
+      "city": "Madrid",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "La Liga",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 529,
+      "name": "Barcelona",
+      "code": "BAR",
+      "country": "Spain",
+      "founded": 1899,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/529.png"
+    },
+    "venue": {
+      "name": "Estadi Olímpic Lluís Companys",
+      "city": "Barcelona",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "La Liga",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 530,
+      "name": "Atlético Madrid",
+      "code": "ATL",
+      "country": "Spain",
+      "founded": 1903,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/530.png"
+    },
+    "venue": {
+      "name": "Metropolitano",
+      "city": "Madrid",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "La Liga",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 536,
+      "name": "Sevilla",
+      "code": "SEV",
+      "country": "Spain",
+      "founded": 1890,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/536.png"
+    },
+    "venue": {
+      "name": "Ramón Sánchez-Pizjuán",
+      "city": "Seville",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "La Liga",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 157,
+      "name": "Bayern Munich",
+      "code": "BAY",
+      "country": "Germany",
+      "founded": 1900,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/157.png"
+    },
+    "venue": {
+      "name": "Allianz Arena",
+      "city": "Munich",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Bundesliga",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 165,
+      "name": "Borussia Dortmund",
+      "code": "BOR",
+      "country": "Germany",
+      "founded": 1909,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/165.png"
+    },
+    "venue": {
+      "name": "Signal Iduna Park",
+      "city": "Dortmund",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Bundesliga",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 168,
+      "name": "Bayer Leverkusen",
+      "code": "BAY",
+      "country": "Germany",
+      "founded": 1904,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/168.png"
+    },
+    "venue": {
+      "name": "BayArena",
+      "city": "Leverkusen",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Bundesliga",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 496,
+      "name": "Juventus",
+      "code": "JUV",
+      "country": "Italy",
+      "founded": 1897,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/496.png"
+    },
+    "venue": {
+      "name": "Allianz Stadium",
+      "city": "Turin",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Serie A",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 505,
+      "name": "Inter",
+      "code": "INT",
+      "country": "Italy",
+      "founded": 1908,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/505.png"
+    },
+    "venue": {
+      "name": "San Siro",
+      "city": "Milan",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Serie A",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 489,
+      "name": "AC Milan",
+      "code": "AC ",
+      "country": "Italy",
+      "founded": 1899,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/489.png"
+    },
+    "venue": {
+      "name": "San Siro",
+      "city": "Milan",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Serie A",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 85,
+      "name": "Paris Saint-Germain",
+      "code": "PAR",
+      "country": "France",
+      "founded": 1970,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/85.png"
+    },
+    "venue": {
+      "name": "Parc des Princes",
+      "city": "Paris",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Ligue 1",
+    "source": "fallback"
+  },
+  {
+    "team": {
+      "id": 79,
+      "name": "Lille",
+      "code": "LIL",
+      "country": "France",
+      "founded": 1944,
+      "national": false,
+      "logo": "https://media.api-sports.io/football/teams/79.png"
+    },
+    "venue": {
+      "name": "Decathlon Arena",
+      "city": "Lille",
+      "capacity": null,
+      "image": null
+    },
+    "leagueName": "Ligue 1",
+    "source": "fallback"
+  }
+]
