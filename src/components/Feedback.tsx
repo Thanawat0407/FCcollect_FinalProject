@@ -1,1 +1,4 @@
-
+import { RefreshCw } from "lucide-react";
+export function LoadingGrid() { return <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4" aria-label="กำลังโหลดข้อมูล">{Array.from({length:8},(_,index)=><div key={index} className="skeleton h-64"/>)}</div>; }
+export function ErrorState({ message, retry }: { message: string; retry: () => void }) { return <div className="rounded-2xl border border-[#E10600]/25 bg-[#E10600]/[.06] p-8 text-center"><p className="mb-4 text-sm leading-7 text-white/75">{message}</p><button className="btn btn-primary px-5" onClick={retry}><RefreshCw size={15}/> ลองอีกครั้ง</button></div>; }
+export function EmptyState({ title }: { title: string }) { return <div className="rounded-2xl border border-dashed border-white/20 bg-[#151515] p-10 text-center text-sm text-white/50">{title}</div>; }
